@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cybersec-kg"
+version = "0.1.0"
+description = "Unified open cybersecurity knowledge graph for Samyama Graph: fetch, ETL, load and audit"
+requires-python = ">=3.11"
+license = "Apache-2.0"
+dependencies = ["pyyaml>=6", "packaging>=23"]
+
+[project.optional-dependencies]
+# rdflib is for the tests only (tests/test_rdf.py parses the Turtle with it): etl.rdf itself needs
+# nothing beyond the standard library, so the export has no extra of its own
+dev = ["pytest>=8", "rdflib>=7"]
+mcp = ["mcp>=2.3,<3"]
+
+[project.scripts]
+# needs the `mcp` extra; without it the script stops with a message saying so (mcp_server.server.main)
+cybersec-kg-mcp = "mcp_server.server:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools.packages.find]
+# every package under these, so a new subpackage (benchmarks.catalog, ...) is not left out
+include = ["etl*", "mcp_server*", "benchmarks*"]
+# every directory under these has an __init__.py (tests/test_packaging.py checks), so none is dropped;
+# schema/, raw/ and build/ are read from a checkout by the ETL steps, not from an installed package
+namespaces = false
+
+[tool.setuptools.package-data]
+# read next to the code at run time: the server's default engine, and the catalog, its question list
+# and query vectors (all three are directly in benchmarks/catalog/, so the glob needs no `**`)
+mcp_server = ["config.yaml"]
+"benchmarks.catalog" = ["*.json"]

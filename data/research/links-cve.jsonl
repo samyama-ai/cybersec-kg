@@ -1,0 +1,3 @@
+{"field": "abstract", "match": "id", "matched": "CVE-2009-1882", "paper": "W1976878954", "rel": "MENTIONS_CVE", "target": "CVE-2009-1882"}
+{"field": "abstract", "match": "id", "matched": "CVE-2009-2688", "paper": "W1976878954", "rel": "MENTIONS_CVE", "target": "CVE-2009-2688"}
+{"field": "abstract", "match": "id", "matched": "CVE-2024-37018", "paper": "W4402951223", "rel": "MENTIONS_CVE", "target": "CVE-2024-37018"}

@@ -1,0 +1,52 @@
+# Runs the test suite on every push to main and every pull request.
+#
+# The tests need no downloaded data: each source reader is tested on small
+# fixtures written by the test itself, so this job needs only Python.
+#
+# No `actions/setup-python`: on this runner image it fails within seconds,
+# because the image ships Python without pip (measured in edge-ai-kg's
+# runner-probe workflow). `apt-get install python3-pip python3-venv` works
+# there, so that is what this does.
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Python tooling
+        run: |
+          set -eu
+          if [ "$(id -u)" -eq 0 ]; then SUDO=""; else SUDO="sudo"; fi
+          $SUDO apt-get update -qq
+          $SUDO apt-get install -y --no-install-recommends python3-pip python3-venv
+
+      # A virtualenv, because Debian marks its own Python externally managed
+      # (PEP 668) and refuses `pip install` into it.
+      - name: Install
+        run: |
+          set -eu
+          python3 -m venv .venv
+          .venv/bin/python -m pip install -e ".[dev]"
+
+      - name: Test
+        run: .venv/bin/pytest -q
+
+      # A suite that collected far fewer tests than expected fails here rather
+      # than passing quietly. The floor sits below the current count.
+      - name: Assert the suite actually ran
+        run: |
+          COUNT=$(.venv/bin/pytest -q --collect-only 2>/dev/null | tail -1 | grep -oE '^[0-9]+')
+          echo "collected ${COUNT} tests"
+          if [ "${COUNT:-0}" -lt 20 ]; then
+            echo "::error::only ${COUNT} tests collected; expected 20+"
+            exit 1
+          fi

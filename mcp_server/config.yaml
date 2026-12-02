@@ -1,0 +1,11 @@
+server:
+  name: cybersec-kg
+  description: >-
+    Query the cybersecurity knowledge graph: CVEs with KEV and EPSS, open-source
+    packages and their advisories, CWE weaknesses, CAPEC, ATT&CK, D3FEND
+    defences, Sigma detections and NIST SP 800-53 controls, plus a synthetic
+    enterprise for attack paths and remediation planning.
+graph:
+  # Override with the CYBERSEC_KG_URL environment variable.
+  url: http://127.0.0.1:8080
+  graph: default

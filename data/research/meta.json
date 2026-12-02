@@ -1,0 +1,36 @@
+{
+  "by_evidence": {
+    "llm-extract": 155,
+    "paper-text": 351
+  },
+  "by_rel": {
+    "MENTIONS_CAPEC": 139,
+    "MENTIONS_CVE": 3,
+    "MENTIONS_CWE": 307,
+    "MENTIONS_TECHNIQUE": 57
+  },
+  "cleaning": {
+    "doi: corrected (hand)": 1,
+    "duplicate_of": 9,
+    "missing venue": 70,
+    "missing year": 0,
+    "oa_url: was another record's DOI": 1,
+    "off_topic": 12,
+    "title: leading emoji": 1,
+    "title: no space after colon": 1,
+    "title: space before colon": 2,
+    "title: trailing full stop": 5,
+    "title: trailing tag": 2,
+    "type: artifact": 7,
+    "type: corrected (hand)": 1,
+    "venue: corrected (hand)": 2,
+    "venue: corrected (openalex-locations)": 17,
+    "venue: repository moved to `repository`": 87,
+    "year: corrected (hand)": 3
+  },
+  "linker_commit": "6c114ea",
+  "links": 506,
+  "papers": 417,
+  "precision": "43/50 links right on a seeded random sample (seed 20261119); 40/50 if three borderline mentions count as wrong",
+  "run": "cybersec"
+}

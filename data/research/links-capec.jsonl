@@ -1,0 +1,139 @@
+{"field": "abstract", "match": "name", "matched": "cross site scripting (xss)", "paper": "W1222699389", "rel": "MENTIONS_CAPEC", "target": "CAPEC-63"}
+{"field": "extract.applications", "match": "name", "matched": "protocol analysis", "paper": "W134285089", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "extract.methods", "match": "name", "matched": "protocol analysis", "paper": "W146244851", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "spear phishing", "paper": "W1490011260", "rel": "MENTIONS_CAPEC", "target": "CAPEC-163"}
+{"field": "extract.problems", "match": "name", "matched": "dns cache poisoning", "paper": "W1494575468", "rel": "MENTIONS_CAPEC", "target": "CAPEC-142"}
+{"field": "extract.subjects", "match": "name", "matched": "dns spoofing", "paper": "W1494575468", "rel": "MENTIONS_CAPEC", "target": "CAPEC-598"}
+{"field": "title", "match": "name", "matched": "protocol analysis", "paper": "W1499326294", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W1530266714", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W1543036588", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.methods", "match": "name", "matched": "black box reverse engineering", "paper": "W1543036588", "rel": "MENTIONS_CAPEC", "target": "CAPEC-189"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W1582331515", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.applications", "match": "name", "matched": "protocol analysis", "paper": "W1603878273", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "extract.subjects", "match": "name", "matched": "port scanning", "paper": "W1744212210", "rel": "MENTIONS_CAPEC", "target": "CAPEC-300"}
+{"field": "extract.subjects", "match": "name", "matched": "privilege escalation", "paper": "W1912565424", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.problems", "match": "name", "matched": "browser fingerprinting", "paper": "W1966175380", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "abstract", "match": "name", "matched": "browser fingerprinting", "paper": "W1972524097", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W1975554273", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "targeted malware", "paper": "W2006942880", "rel": "MENTIONS_CAPEC", "target": "CAPEC-542"}
+{"field": "abstract", "match": "name", "matched": "protocol analysis", "paper": "W2043773242", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "browser fingerprinting", "paper": "W2045726900", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2049867480", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "dns cache poisoning", "paper": "W2072730946", "rel": "MENTIONS_CAPEC", "target": "CAPEC-142"}
+{"field": "title", "match": "name", "matched": "authentication bypass", "paper": "W2091939272", "rel": "MENTIONS_CAPEC", "target": "CAPEC-115"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2115175195", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2115675703", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2125083487", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "reverse engineering", "paper": "W2129208788", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2137530017", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2143472559", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2151300055", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "privilege escalation", "paper": "W2153497135", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "title", "match": "name", "matched": "reverse engineering", "paper": "W2156453323", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.subjects", "match": "name", "matched": "browser fingerprinting", "paper": "W2159764755", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "extract.applications", "match": "name", "matched": "protocol analysis", "paper": "W2161706819", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "cross site scripting (xss)", "paper": "W2162316255", "rel": "MENTIONS_CAPEC", "target": "CAPEC-63"}
+{"field": "extract.subjects", "match": "name", "matched": "privilege escalation", "paper": "W2163563130", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "abstract", "match": "name", "matched": "cache poisoning", "paper": "W2167370920", "rel": "MENTIONS_CAPEC", "target": "CAPEC-141"}
+{"field": "abstract", "match": "name", "matched": "dns cache poisoning", "paper": "W2167370920", "rel": "MENTIONS_CAPEC", "target": "CAPEC-142"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W2295974667", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2296452361", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "browser fingerprinting", "paper": "W2297075900", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W2329308213", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.subjects", "match": "name", "matched": "reverse engineering", "paper": "W2345585541", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "dns cache poisoning", "paper": "W2346063447", "rel": "MENTIONS_CAPEC", "target": "CAPEC-142"}
+{"field": "abstract", "match": "name", "matched": "shoulder surfing", "paper": "W2396609477", "rel": "MENTIONS_CAPEC", "target": "CAPEC-508"}
+{"field": "title", "match": "name", "matched": "reverse engineering", "paper": "W2398729674", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "privilege escalation", "paper": "W2399034518", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "title", "match": "name", "matched": "reverse engineering", "paper": "W2401156470", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.subjects", "match": "name", "matched": "privilege escalation", "paper": "W2473598730", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W2474699623", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "privilege escalation", "paper": "W2505343551", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W2512784977", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.applications", "match": "name", "matched": "reverse engineering", "paper": "W2514974017", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.methods", "match": "name", "matched": "electromagnetic side channel attack", "paper": "W2533043266", "rel": "MENTIONS_CAPEC", "target": "CAPEC-622"}
+{"field": "extract.subjects", "match": "name", "matched": "browser fingerprinting", "paper": "W2535603283", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2546910111", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W2575425722", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.problems", "match": "name", "matched": "privilege escalation", "paper": "W2739622327", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.applications", "match": "name", "matched": "reverse engineering", "paper": "W2753395445", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W2763467770", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.methods", "match": "name", "matched": "protocol analysis", "paper": "W2765700031", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2795222486", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "port scanning", "paper": "W284347760", "rel": "MENTIONS_CAPEC", "target": "CAPEC-300"}
+{"field": "extract.methods", "match": "name", "matched": "protocol analysis", "paper": "W2854550545", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "title", "match": "name", "matched": "reverse engineering", "paper": "W2888787871", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W2889508486", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.subjects", "match": "name", "matched": "mobile phishing", "paper": "W2902942389", "rel": "MENTIONS_CAPEC", "target": "CAPEC-164"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W2927543040", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "abstract", "match": "name", "matched": "dns spoofing", "paper": "W2932741641", "rel": "MENTIONS_CAPEC", "target": "CAPEC-598"}
+{"field": "extract.subjects", "match": "name", "matched": "privilege escalation", "paper": "W2939057911", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W2954241526", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "application fingerprinting", "paper": "W2959284240", "rel": "MENTIONS_CAPEC", "target": "CAPEC-541"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W2974891422", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W3007037833", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W3007264885", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "application fingerprinting", "paper": "W3007562398", "rel": "MENTIONS_CAPEC", "target": "CAPEC-541"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W3015177556", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "bluetooth impersonation attacks (bias)", "paper": "W3015314850", "rel": "MENTIONS_CAPEC", "target": "CAPEC-667"}
+{"field": "title", "match": "name", "matched": "browser fingerprinting", "paper": "W3015392158", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W3015685940", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "title", "match": "name", "matched": "load value injection", "paper": "W3015844221", "rel": "MENTIONS_CAPEC", "target": "CAPEC-696"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W3015942900", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.subjects", "match": "name", "matched": "privilege escalation", "paper": "W3029114445", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.problems", "match": "name", "matched": "privilege escalation", "paper": "W3036082970", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "title", "match": "name", "matched": "dns cache poisoning", "paper": "W3096245080", "rel": "MENTIONS_CAPEC", "target": "CAPEC-142"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W3102933117", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.problems", "match": "name", "matched": "reverse engineering", "paper": "W3155555003", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W3164551084", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "shoulder surfing", "paper": "W3214026357", "rel": "MENTIONS_CAPEC", "target": "CAPEC-508"}
+{"field": "extract.methods", "match": "name", "matched": "protocol analysis", "paper": "W4283072631", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W4285586654", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.subjects", "match": "name", "matched": "pointer manipulation", "paper": "W4292956935", "rel": "MENTIONS_CAPEC", "target": "CAPEC-129"}
+{"field": "extract.subjects", "match": "name", "matched": "reverse engineering", "paper": "W4294811443", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W4305001257", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W4324093415", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W4386033763", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "spear phishing", "paper": "W4388191137", "rel": "MENTIONS_CAPEC", "target": "CAPEC-163"}
+{"field": "abstract", "match": "name", "matched": "cache poisoning", "paper": "W4388775491", "rel": "MENTIONS_CAPEC", "target": "CAPEC-141"}
+{"field": "extract.subjects", "match": "name", "matched": "dns cache poisoning", "paper": "W4388775491", "rel": "MENTIONS_CAPEC", "target": "CAPEC-142"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W4391725269", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "protocol analysis", "paper": "W4392466677", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W4394745954", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.subjects", "match": "name", "matched": "pointer manipulation", "paper": "W4399851008", "rel": "MENTIONS_CAPEC", "target": "CAPEC-129"}
+{"field": "extract.methods", "match": "name", "matched": "traffic injection", "paper": "W4401753016", "rel": "MENTIONS_CAPEC", "target": "CAPEC-594"}
+{"field": "extract.applications", "match": "name", "matched": "reverse engineering", "paper": "W4404783570", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.methods", "match": "name", "matched": "protocol analysis", "paper": "W4409854744", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W4411721754", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W4411721787", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "reverse engineering", "paper": "W4412152666", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.methods", "match": "name", "matched": "protocol analysis", "paper": "W4412694649", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "extract.subjects", "match": "name", "matched": "spear phishing", "paper": "W4413239790", "rel": "MENTIONS_CAPEC", "target": "CAPEC-163"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W4414104391", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W4415308404", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W4415309343", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W4416258852", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W4416541023", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "extract.applications", "match": "name", "matched": "protocol analysis", "paper": "W647742179", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "extract.subjects", "match": "name", "matched": "browser fingerprinting", "paper": "W7106421104", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W7126220716", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "abstract", "match": "name", "matched": "hardware fault injection", "paper": "W7127338868", "rel": "MENTIONS_CAPEC", "target": "CAPEC-624"}
+{"field": "title", "match": "name", "matched": "protocol analysis", "paper": "W7161756455", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "title", "match": "name", "matched": "protocol analysis", "paper": "W7162297716", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W7164515896", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W7165673869", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "protocol analysis", "paper": "W7165791870", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W7166063983", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "extract.methods", "match": "name", "matched": "reverse engineering", "paper": "W7166852086", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "privilege escalation", "paper": "W7166852086", "rel": "MENTIONS_CAPEC", "target": "CAPEC-233"}
+{"field": "abstract", "match": "name", "matched": "browser fingerprinting", "paper": "W7170039037", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W7202139941", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "protocol analysis", "paper": "W7213599480", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W7214398963", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W7224831052", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "reverse engineering", "paper": "W7225018563", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W7225239520", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "abstract", "match": "name", "matched": "reverse engineering", "paper": "W7225657487", "rel": "MENTIONS_CAPEC", "target": "CAPEC-188"}
+{"field": "title", "match": "name", "matched": "browser fingerprinting", "paper": "W7225855432", "rel": "MENTIONS_CAPEC", "target": "CAPEC-472"}
+{"field": "extract.methods", "match": "name", "matched": "protocol analysis", "paper": "W7225910014", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}
+{"field": "extract.methods", "match": "name", "matched": "protocol analysis", "paper": "W851575271", "rel": "MENTIONS_CAPEC", "target": "CAPEC-192"}

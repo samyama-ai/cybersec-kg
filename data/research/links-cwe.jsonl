@@ -1,0 +1,307 @@
+{"field": "title", "match": "name", "matched": "cross site scripting", "paper": "W1222699389", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "title", "match": "name", "matched": "side channel attack", "paper": "W1427174644", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.problems", "match": "name", "matched": "memory corruption", "paper": "W1477563924", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "title", "match": "name", "matched": "drive by download", "paper": "W1485337887", "rel": "MENTIONS_CWE", "target": "CWE-601"}
+{"field": "abstract", "match": "name", "matched": "buffer overflow", "paper": "W1507845365", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.subjects", "match": "name", "matched": "buffer underflow", "paper": "W1507845365", "rel": "MENTIONS_CWE", "target": "CWE-124"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W1538332098", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "hidden functionality", "paper": "W1544837488", "rel": "MENTIONS_CWE", "target": "CWE-912"}
+{"field": "title", "match": "name", "matched": "process control", "paper": "W157492013", "rel": "MENTIONS_CWE", "target": "CWE-114"}
+{"field": "abstract", "match": "name", "matched": "cross site scripting", "paper": "W1582331515", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "abstract", "match": "name", "matched": "weak authentication", "paper": "W1605786385", "rel": "MENTIONS_CWE", "target": "CWE-1390"}
+{"field": "title", "match": "name", "matched": "buffer overflow", "paper": "W1655226010", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W1694077306", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "information disclosure", "paper": "W1870833290", "rel": "MENTIONS_CWE", "target": "CWE-200"}
+{"field": "extract.subjects", "match": "name", "matched": "buffer overflow", "paper": "W1878544538", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "use after free", "paper": "W1878544538", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W1934458198", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W1934458198", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "information leak", "paper": "W1964281299", "rel": "MENTIONS_CWE", "target": "CWE-200"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W1964281299", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "title", "match": "name", "matched": "drive by download", "paper": "W1970867218", "rel": "MENTIONS_CWE", "target": "CWE-601"}
+{"field": "abstract", "match": "name", "matched": "buffer overflow", "paper": "W1971733255", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.subjects", "match": "name", "matched": "improper input validation", "paper": "W1971733255", "rel": "MENTIONS_CWE", "target": "CWE-20"}
+{"field": "abstract", "match": "name", "matched": "buffer overflow", "paper": "W1982778414", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "title", "match": "name", "matched": "drive by download", "paper": "W1987644478", "rel": "MENTIONS_CWE", "target": "CWE-601"}
+{"field": "abstract", "match": "name", "matched": "intent spoofing", "paper": "W1988036170", "rel": "MENTIONS_CWE", "target": "CWE-925"}
+{"field": "extract.subjects", "match": "name", "matched": "buffer overflow", "paper": "W1992114977", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W1992291252", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W1997394198", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "title", "match": "name", "matched": "use after free", "paper": "W1997394198", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "extract.problems", "match": "name", "matched": "memory corruption", "paper": "W201766245", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "failing open", "paper": "W2021327598", "rel": "MENTIONS_CWE", "target": "CWE-636"}
+{"field": "extract.problems", "match": "name", "matched": "weak authentication", "paper": "W2032719203", "rel": "MENTIONS_CWE", "target": "CWE-1390"}
+{"field": "title", "match": "name", "matched": "drive by download", "paper": "W2037109870", "rel": "MENTIONS_CWE", "target": "CWE-601"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W2037322308", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "title", "match": "name", "matched": "process control", "paper": "W2056451850", "rel": "MENTIONS_CWE", "target": "CWE-114"}
+{"field": "title", "match": "name", "matched": "double free", "paper": "W2059278087", "rel": "MENTIONS_CWE", "target": "CWE-415"}
+{"field": "title", "match": "name", "matched": "use after free", "paper": "W2059278087", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W2061354941", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2072102701", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "extract.subjects", "match": "name", "matched": "drive by download", "paper": "W2082180526", "rel": "MENTIONS_CWE", "target": "CWE-601"}
+{"field": "abstract", "match": "name", "matched": "cross site scripting", "paper": "W2085925880", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "title", "match": "name", "matched": "memory corruption", "paper": "W2086839628", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "buffer overflow", "paper": "W2098010707", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.applications", "match": "name", "matched": "memory corruption", "paper": "W2098010707", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "buffer overflow", "paper": "W2105209441", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "cross site scripting", "paper": "W2110986027", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "abstract", "match": "name", "matched": "process control", "paper": "W2111404412", "rel": "MENTIONS_CWE", "target": "CWE-114"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2114030344", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "trojan horse", "paper": "W2117030266", "rel": "MENTIONS_CWE", "target": "CWE-507"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W2117798902", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2117798902", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2119028650", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W2124360577", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "buffer overflow", "paper": "W2128637495", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.subjects", "match": "name", "matched": "buffer overflow", "paper": "W2133592286", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2133592286", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "insufficient entropy", "paper": "W2134101189", "rel": "MENTIONS_CWE", "target": "CWE-331"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2136286495", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "buffer overflow", "paper": "W2146491924", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W2150620897", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.problems", "match": "name", "matched": "memory safety", "paper": "W2150662965", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2151300055", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W2159216827", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "drive by download", "paper": "W2160289821", "rel": "MENTIONS_CWE", "target": "CWE-601"}
+{"field": "title", "match": "name", "matched": "cross site scripting", "paper": "W2162316255", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "extract.subjects", "match": "name", "matched": "memory corruption", "paper": "W2163563130", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2258876169", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "stack buffer overflow", "paper": "W2293825325", "rel": "MENTIONS_CWE", "target": "CWE-121"}
+{"field": "extract.applications", "match": "name", "matched": "side channel attack", "paper": "W2337480911", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.subjects", "match": "name", "matched": "covert channel", "paper": "W2337480911", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2398729674", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "confused deputy", "paper": "W2399034518", "rel": "MENTIONS_CWE", "target": "CWE-441"}
+{"field": "extract.methods", "match": "name", "matched": "covert channel", "paper": "W2400528202", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "unnecessary complexity", "paper": "W2463516579", "rel": "MENTIONS_CWE", "target": "CWE-637"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W2474699623", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W2474699623", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "ppi", "paper": "W2476865836", "rel": "MENTIONS_CWE", "target": "CWE-359"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2484027757", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "stack overflow", "paper": "W2511044583", "rel": "MENTIONS_CWE", "target": "CWE-121"}
+{"field": "extract.problems", "match": "name", "matched": "information disclosure", "paper": "W2516668814", "rel": "MENTIONS_CWE", "target": "CWE-200"}
+{"field": "abstract", "match": "name", "matched": "information leak", "paper": "W2517176850", "rel": "MENTIONS_CWE", "target": "CWE-200"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2517176850", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W2529194139", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "buffer overflow", "paper": "W2529582363", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory leak", "paper": "W2529582363", "rel": "MENTIONS_CWE", "target": "CWE-401"}
+{"field": "abstract", "match": "name", "matched": "use after free", "paper": "W2529582363", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2529582363", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2532499458", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2533043266", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.subjects", "match": "name", "matched": "memory corruption", "paper": "W2534135179", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "title", "match": "name", "matched": "type confusion", "paper": "W2534135179", "rel": "MENTIONS_CWE", "target": "CWE-843"}
+{"field": "extract.subjects", "match": "name", "matched": "memory corruption", "paper": "W2537014044", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W2550858797", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2574017551", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2575425722", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2593994116", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W2604664164", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "phi", "paper": "W2606413522", "rel": "MENTIONS_CWE", "target": "CWE-359"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W2606752733", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "title", "match": "name", "matched": "use after free", "paper": "W2606752733", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2611887307", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.applications", "match": "name", "matched": "memory safety", "paper": "W2612168751", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.subjects", "match": "name", "matched": "stack buffer overflow", "paper": "W2612168751", "rel": "MENTIONS_CWE", "target": "CWE-121"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2612687770", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2613229705", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2616901112", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2664885055", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2701225458", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2727025244", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "cross site scripting", "paper": "W2732351623", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2741866430", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W2766545755", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.applications", "match": "name", "matched": "side channel attack", "paper": "W2769061097", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W2779850521", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W2791018263", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "race condition", "paper": "W2793974819", "rel": "MENTIONS_CWE", "target": "CWE-362"}
+{"field": "title", "match": "name", "matched": "stack overflow", "paper": "W2794992746", "rel": "MENTIONS_CWE", "target": "CWE-121"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2795222486", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W2810584084", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "extract.methods", "match": "name", "matched": "covert channel", "paper": "W2884294823", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W2889199359", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "confused deputy", "paper": "W2889199359", "rel": "MENTIONS_CWE", "target": "CWE-441"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W2890914193", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W2900533666", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W2913530642", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "race condition", "paper": "W2946869648", "rel": "MENTIONS_CWE", "target": "CWE-362"}
+{"field": "abstract", "match": "name", "matched": "use after free", "paper": "W2947243817", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "extract.subjects", "match": "name", "matched": "side channel attack", "paper": "W2951187092", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2953150480", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.problems", "match": "name", "matched": "memory safety", "paper": "W2963934162", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "title", "match": "name", "matched": "stack overflow", "paper": "W2964144088", "rel": "MENTIONS_CWE", "target": "CWE-121"}
+{"field": "extract.methods", "match": "name", "matched": "covert channel", "paper": "W2964206587", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W2964281551", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "process control", "paper": "W2972371309", "rel": "MENTIONS_CWE", "target": "CWE-114"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W2978995152", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W2982827547", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W2995955028", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.applications", "match": "name", "matched": "side channel attack", "paper": "W3007037833", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W3015513242", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W3015806656", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W3015942900", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W3016124431", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W3016526453", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "title", "match": "name", "matched": "memory corruption", "paper": "W3018869576", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "title", "match": "name", "matched": "use after free", "paper": "W3019415692", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "title", "match": "name", "matched": "stack overflow", "paper": "W3032791547", "rel": "MENTIONS_CWE", "target": "CWE-121"}
+{"field": "extract.problems", "match": "name", "matched": "weak authentication", "paper": "W3036185147", "rel": "MENTIONS_CWE", "target": "CWE-1390"}
+{"field": "abstract", "match": "name", "matched": "ppi", "paper": "W3093690648", "rel": "MENTIONS_CWE", "target": "CWE-359"}
+{"field": "abstract", "match": "name", "matched": "information disclosure", "paper": "W3096372727", "rel": "MENTIONS_CWE", "target": "CWE-200"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W3096372727", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W3097736620", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "confused deputy", "paper": "W3102933117", "rel": "MENTIONS_CWE", "target": "CWE-441"}
+{"field": "extract.subjects", "match": "name", "matched": "information disclosure", "paper": "W3125675149", "rel": "MENTIONS_CWE", "target": "CWE-200"}
+{"field": "extract.subjects", "match": "name", "matched": "buffer overflow", "paper": "W3127782461", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W3153001680", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W3155555003", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W3160448675", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "extract.subjects", "match": "name", "matched": "buffer overflow", "paper": "W3161071537", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.subjects", "match": "name", "matched": "memory leak", "paper": "W3161071537", "rel": "MENTIONS_CWE", "target": "CWE-401"}
+{"field": "abstract", "match": "name", "matched": "privacy violation", "paper": "W3186626619", "rel": "MENTIONS_CWE", "target": "CWE-359"}
+{"field": "extract.problems", "match": "name", "matched": "side channel attack", "paper": "W3203012334", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "pii", "paper": "W3204827057", "rel": "MENTIONS_CWE", "target": "CWE-359"}
+{"field": "abstract", "match": "name", "matched": "css", "paper": "W3205577829", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "title", "match": "name", "matched": "memory safety", "paper": "W3206881395", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W3213793813", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W4200635588", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "cross site scripting", "paper": "W4206358530", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W4221048168", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W4221048168", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "use after free", "paper": "W4226502151", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W4242926647", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W4252137572", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "information disclosure", "paper": "W4288086178", "rel": "MENTIONS_CWE", "target": "CWE-200"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W4308411157", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "title", "match": "name", "matched": "use after free", "paper": "W4308411157", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "extract.subjects", "match": "name", "matched": "memory corruption", "paper": "W4309137721", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W4385452929", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W4388483636", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W4388584749", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "information leak", "paper": "W4388858833", "rel": "MENTIONS_CWE", "target": "CWE-200"}
+{"field": "extract.subjects", "match": "name", "matched": "prompt injection", "paper": "W4388886073", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "dependency confusion", "paper": "W4389279109", "rel": "MENTIONS_CWE", "target": "CWE-427"}
+{"field": "abstract", "match": "name", "matched": "css", "paper": "W4389636360", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "abstract", "match": "name", "matched": "css", "paper": "W4390538036", "rel": "MENTIONS_CWE", "target": "CWE-79"}
+{"field": "title", "match": "name", "matched": "stack overflow", "paper": "W4393152795", "rel": "MENTIONS_CWE", "target": "CWE-121"}
+{"field": "extract.applications", "match": "name", "matched": "side channel attack", "paper": "W4394595229", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "title", "match": "name", "matched": "memory safety", "paper": "W4394595272", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.subjects", "match": "name", "matched": "buffer overflow", "paper": "W4399516134", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.subjects", "match": "name", "matched": "memory leak", "paper": "W4399516134", "rel": "MENTIONS_CWE", "target": "CWE-401"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W4399516134", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W4399851008", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W4402264002", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W4402264002", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "extract.subjects", "match": "name", "matched": "buffer overflow", "paper": "W4402264134", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "id", "matched": "CWE-119", "paper": "W4403318507", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "id", "matched": "CWE-190", "paper": "W4403318507", "rel": "MENTIONS_CWE", "target": "CWE-190"}
+{"field": "abstract", "match": "id", "matched": "CWE-20", "paper": "W4403318507", "rel": "MENTIONS_CWE", "target": "CWE-20"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W4403884175", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "extract.subjects", "match": "name", "matched": "prompt injection", "paper": "W4404260063", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "extract.subjects", "match": "name", "matched": "pii", "paper": "W4404260063", "rel": "MENTIONS_CWE", "target": "CWE-359"}
+{"field": "abstract", "match": "name", "matched": "weak authentication", "paper": "W4404579260", "rel": "MENTIONS_CWE", "target": "CWE-1390"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W4405181662", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W4405181838", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W4405183072", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W4407070057", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W4408750112", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.problems", "match": "name", "matched": "memory safety", "paper": "W4410350106", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.methods", "match": "name", "matched": "memory leak", "paper": "W4411337282", "rel": "MENTIONS_CWE", "target": "CWE-401"}
+{"field": "title", "match": "name", "matched": "memory safety", "paper": "W4411337585", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W4411337807", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "extract.methods", "match": "name", "matched": "out of bounds read", "paper": "W4411337826", "rel": "MENTIONS_CWE", "target": "CWE-125"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W4411337826", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W4413277723", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "extract.subjects", "match": "name", "matched": "out of bounds read", "paper": "W4413469567", "rel": "MENTIONS_CWE", "target": "CWE-125"}
+{"field": "extract.subjects", "match": "name", "matched": "double free", "paper": "W4413469567", "rel": "MENTIONS_CWE", "target": "CWE-415"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W4414104391", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "use after free", "paper": "W4414104391", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W4414736153", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "title", "match": "name", "matched": "pii", "paper": "W4415089829", "rel": "MENTIONS_CWE", "target": "CWE-359"}
+{"field": "extract.problems", "match": "name", "matched": "prompt injection", "paper": "W4415281215", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "extract.methods", "match": "name", "matched": "covert channel", "paper": "W4415308404", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "extract.applications", "match": "name", "matched": "covert channel", "paper": "W4415309343", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "use after free", "paper": "W4415331360", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W4415796822", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "extract.methods", "match": "name", "matched": "dynamic evaluation", "paper": "W4415796822", "rel": "MENTIONS_CWE", "target": "CWE-627"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W4416178199", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "extract.applications", "match": "name", "matched": "memory corruption", "paper": "W4416258852", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W4416284488", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W4416549086", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "race condition", "paper": "W4416549312", "rel": "MENTIONS_CWE", "target": "CWE-362"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W4416549312", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W4416549384", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W4416959534", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "quadratic complexity", "paper": "W4417268856", "rel": "MENTIONS_CWE", "target": "CWE-407"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W4417439511", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W4417449788", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W7111331694", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "extract.subjects", "match": "name", "matched": "memory corruption", "paper": "W7114769138", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "extract.methods", "match": "name", "matched": "covert channel", "paper": "W7115016943", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "title", "match": "name", "matched": "stack overflow", "paper": "W7117109273", "rel": "MENTIONS_CWE", "target": "CWE-121"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W7117538756", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W7117587198", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7118946420", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7124429760", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W7124431959", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W7127453644", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W7128035463", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W7128378279", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W7133561606", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "extract.metrics", "match": "name", "matched": "prompt injection", "paper": "W7138997587", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "title", "match": "name", "matched": "memory corruption", "paper": "W7140663985", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "process control", "paper": "W7158062405", "rel": "MENTIONS_CWE", "target": "CWE-114"}
+{"field": "abstract", "match": "name", "matched": "dynamic evaluation", "paper": "W7160244616", "rel": "MENTIONS_CWE", "target": "CWE-627"}
+{"field": "extract.subjects", "match": "name", "matched": "prompt injection", "paper": "W7160662622", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "confused deputy", "paper": "W7160662622", "rel": "MENTIONS_CWE", "target": "CWE-441"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W7161032443", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W7161035235", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "abstract", "match": "name", "matched": "confused deputy", "paper": "W7163195835", "rel": "MENTIONS_CWE", "target": "CWE-441"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W7163593095", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W7164149296", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W7164926726", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "pii", "paper": "W7165369333", "rel": "MENTIONS_CWE", "target": "CWE-359"}
+{"field": "abstract", "match": "name", "matched": "side channel attack", "paper": "W7165457841", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "title", "match": "name", "matched": "memory safety", "paper": "W7165651311", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W7165654205", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "use after free", "paper": "W7165673869", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "abstract", "match": "name", "matched": "null deref", "paper": "W7165673869", "rel": "MENTIONS_CWE", "target": "CWE-476"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W7165736730", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "use after free", "paper": "W7166063983", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7166742632", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "use after free", "paper": "W7166742632", "rel": "MENTIONS_CWE", "target": "CWE-416"}
+{"field": "extract.subjects", "match": "name", "matched": "null pointer dereference", "paper": "W7166742632", "rel": "MENTIONS_CWE", "target": "CWE-476"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W7166742632", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "type confusion", "paper": "W7166742632", "rel": "MENTIONS_CWE", "target": "CWE-843"}
+{"field": "extract.subjects", "match": "name", "matched": "memory safety", "paper": "W7166820604", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W7166840166", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7166853997", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "title", "match": "name", "matched": "memory corruption", "paper": "W7166853997", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7166856001", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W7166856001", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W7166875124", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7167044648", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.subjects", "match": "name", "matched": "prompt injection", "paper": "W7167216440", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W7167644383", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7168343616", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7168984115", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W7171391727", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7171968070", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W7172415914", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W7196941018", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "prompt injection", "paper": "W7202388788", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7204206891", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "abstract", "match": "name", "matched": "memory corruption", "paper": "W7204206891", "rel": "MENTIONS_CWE", "target": "CWE-787"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W7212236277", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "title", "match": "name", "matched": "prompt injection", "paper": "W7214992696", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "abstract", "match": "name", "matched": "covert channel", "paper": "W7215946807", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "extract.methods", "match": "name", "matched": "covert channel", "paper": "W7220861422", "rel": "MENTIONS_CWE", "target": "CWE-514"}
+{"field": "extract.subjects", "match": "name", "matched": "prompt injection", "paper": "W7221014444", "rel": "MENTIONS_CWE", "target": "CWE-1427"}
+{"field": "extract.subjects", "match": "name", "matched": "null pointer dereference", "paper": "W7221780168", "rel": "MENTIONS_CWE", "target": "CWE-476"}
+{"field": "abstract", "match": "name", "matched": "uncaught exception", "paper": "W7222946151", "rel": "MENTIONS_CWE", "target": "CWE-248"}
+{"field": "abstract", "match": "name", "matched": "ui redress attack", "paper": "W7223887289", "rel": "MENTIONS_CWE", "target": "CWE-1021"}
+{"field": "title", "match": "name", "matched": "memory safety", "paper": "W7224927832", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W7225742942", "rel": "MENTIONS_CWE", "target": "CWE-203"}
+{"field": "abstract", "match": "name", "matched": "ui redress attack", "paper": "W7225849872", "rel": "MENTIONS_CWE", "target": "CWE-1021"}
+{"field": "abstract", "match": "name", "matched": "memory safety", "paper": "W7225880006", "rel": "MENTIONS_CWE", "target": "CWE-119"}
+{"field": "extract.methods", "match": "name", "matched": "side channel attack", "paper": "W98341770", "rel": "MENTIONS_CWE", "target": "CWE-203"}

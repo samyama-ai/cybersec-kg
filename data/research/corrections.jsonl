@@ -1,0 +1,24 @@
+{"evidence": "USENIX Security 2012: https://www.usenix.org/conference/usenixsecurity12/technical-sessions/presentation/heninger", "field": "year", "id": "W2134101189", "value": 2012, "was": null}
+{"evidence": "USENIX Security 2012 (same page)", "field": "venue", "id": "W2134101189", "value": "USENIX Security Symposium", "was": null}
+{"evidence": "USENIX Security 2011: https://www.usenix.org/legacy/events/sec11/tech/full_papers/Checkoway.pdf", "field": "year", "id": "W87635799", "value": 2011, "was": null}
+{"evidence": "USENIX Security 2011 (same paper)", "field": "venue", "id": "W87635799", "value": "USENIX Security Symposium", "was": null}
+{"evidence": "DataCite 10.5281/zenodo.22831586: deposited 2026-09-25; its 'issued' date 2027-03-22 is after the run", "field": "year", "id": "W7214398963", "value": 2026, "was": 2027}
+{"evidence": "DataCite: 10.21227/249a-3f26 is an IEEE DataPort dataset; the record is the arXiv paper its oa_url points to (arXiv 1811.07153)", "field": "doi", "id": "W2900533666", "value": "https://doi.org/10.48550/arxiv.1811.07153", "was": "https://doi.org/10.21227/249a-3f26"}
+{"evidence": "DataCite 10.5281/zenodo.17964520: resourceTypeGeneral Software", "field": "type", "id": "W7115892871", "value": "artifact", "was": "conference-paper"}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W1427174644", "value": "USENIX Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W1507845365", "value": "USENIX Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2124360577", "value": "Operating Systems Design and Implementation", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2398729674", "value": "Network and Distributed System Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2399034518", "value": "Network and Distributed System Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2474699623", "value": "USENIX Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2529194139", "value": "International Conference on Learning Representations", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2888787871", "value": "USENIX Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2889199359", "value": "USENIX Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2889508486", "value": "USENIX Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2947243817", "value": "USENIX Annual Technical Conference", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W2964206587", "value": "USENIX Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W3018869576", "value": "USENIX Security Symposium", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W4403884175", "value": "International Conference on Learning Representations", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W4417268856", "value": "Transactions on machine learning research", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W7168984115", "value": "Leibniz international proceedings in informatics", "was": null}
+{"by": "openalex-locations", "evidence": "OpenAlex lists this venue among the work's own locations", "field": "venue", "id": "W7171391727", "value": "International Conference on Machine Learning", "was": null}

@@ -1,0 +1,57 @@
+{"field": "extract.problems", "match": "name", "matched": "remote services", "paper": "W1434079718", "rel": "MENTIONS_TECHNIQUE", "target": "T1021"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W1544837488", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "extract.subjects", "match": "name", "matched": "downgrade attack", "paper": "W2021327598", "rel": "MENTIONS_TECHNIQUE", "target": "T1689"}
+{"field": "extract.methods", "match": "name", "matched": "downgrade attack", "paper": "W2042923641", "rel": "MENTIONS_TECHNIQUE", "target": "T1689"}
+{"field": "abstract", "match": "name", "matched": "system services", "paper": "W2083469471", "rel": "MENTIONS_TECHNIQUE", "target": "T1569"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W2508928295", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "extract.subjects", "match": "name", "matched": "indirect prompt injection", "paper": "W2529194139", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W2568394246", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "extract.applications", "match": "name", "matched": "account discovery", "paper": "W2576500891", "rel": "MENTIONS_TECHNIQUE", "target": "T1087"}
+{"field": "title", "match": "name", "matched": "social engineering", "paper": "W2604691034", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "system services", "paper": "W2605883969", "rel": "MENTIONS_TECHNIQUE", "target": "T1569"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W2753871665", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "wi fi networks", "paper": "W2767098552", "rel": "MENTIONS_TECHNIQUE", "target": "T1669"}
+{"field": "abstract", "match": "name", "matched": "system services", "paper": "W2768883215", "rel": "MENTIONS_TECHNIQUE", "target": "T1569"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W2787883030", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "extract.methods", "match": "name", "matched": "data obfuscation", "paper": "W2791935104", "rel": "MENTIONS_TECHNIQUE", "target": "T1001"}
+{"field": "title", "match": "name", "matched": "location tracking", "paper": "W2794045175", "rel": "MENTIONS_TECHNIQUE", "target": "T1430"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W2794524317", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "active scanning", "paper": "W2799441662", "rel": "MENTIONS_TECHNIQUE", "target": "T1595"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W2837911466", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "network sniffing", "paper": "W2911505293", "rel": "MENTIONS_TECHNIQUE", "target": "T1040"}
+{"field": "abstract", "match": "name", "matched": "wi fi networks", "paper": "W3016124431", "rel": "MENTIONS_TECHNIQUE", "target": "T1669"}
+{"field": "extract.methods", "match": "name", "matched": "content injection", "paper": "W3090219579", "rel": "MENTIONS_TECHNIQUE", "target": "T1659"}
+{"field": "abstract", "match": "name", "matched": "financial theft", "paper": "W3132822841", "rel": "MENTIONS_TECHNIQUE", "target": "T1657"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W3138230581", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W3173896468", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W4293097969", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W4298869031", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W4385452929", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W4388191137", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "title", "match": "name", "matched": "indirect prompt injection", "paper": "W4388886073", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "generate content", "paper": "W4391724817", "rel": "MENTIONS_TECHNIQUE", "target": "T1683"}
+{"field": "abstract", "match": "name", "matched": "content injection", "paper": "W4396622007", "rel": "MENTIONS_TECHNIQUE", "target": "T1659"}
+{"field": "extract.methods", "match": "name", "matched": "data encoding", "paper": "W4401753016", "rel": "MENTIONS_TECHNIQUE", "target": "T1132"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W4402263680", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W4402670146", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W4406866500", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W4410609100", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "generate content", "paper": "W4412158322", "rel": "MENTIONS_TECHNIQUE", "target": "T1683"}
+{"field": "abstract", "match": "name", "matched": "location tracking", "paper": "W4412722572", "rel": "MENTIONS_TECHNIQUE", "target": "T1430"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W4414804934", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W4416541023", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "extract.subjects", "match": "name", "matched": "location tracking", "paper": "W7115892871", "rel": "MENTIONS_TECHNIQUE", "target": "T1430"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W7138997587", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W7160662622", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W7160662622", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W7163195835", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W7164149296", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W7166871951", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W7166875124", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "direct prompt injection", "paper": "W7166875124", "rel": "MENTIONS_TECHNIQUE", "target": "T1699"}
+{"field": "title", "match": "name", "matched": "location tracking", "paper": "W7168269155", "rel": "MENTIONS_TECHNIQUE", "target": "T1430"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W7171391727", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "active scanning", "paper": "W7214681316", "rel": "MENTIONS_TECHNIQUE", "target": "T1595"}
+{"field": "abstract", "match": "name", "matched": "indirect prompt injection", "paper": "W7221759295", "rel": "MENTIONS_TECHNIQUE", "target": "T1698"}
+{"field": "abstract", "match": "name", "matched": "social engineering", "paper": "W7225187152", "rel": "MENTIONS_TECHNIQUE", "target": "T1684"}
+{"field": "abstract", "match": "name", "matched": "location tracking", "paper": "W87635799", "rel": "MENTIONS_TECHNIQUE", "target": "T1430"}

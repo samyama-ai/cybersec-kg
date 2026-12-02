@@ -11,3 +11,7 @@ build/
 *.sigstore.json
 .env
 .DS_Store
+*.log
+build-*/
+*.egg-info/
+embeddings/
