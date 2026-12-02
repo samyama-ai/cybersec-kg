@@ -13,8 +13,10 @@ dependencies = ["pyyaml>=6", "packaging>=23"]
 [project.optional-dependencies]
 # rdflib is for the tests only (tests/test_rdf.py parses the Turtle with it): etl.rdf itself needs
 # nothing beyond the standard library, so the export has no extra of its own
-dev = ["pytest>=8", "rdflib>=7"]
+dev = ["pytest>=8", "rdflib>=7", "rich>=13"]
 mcp = ["mcp>=2.3,<3"]
+# the narrated terminal demo (python -m demo.demo)
+demo = ["rich>=13"]
 
 [project.scripts]
 # needs the `mcp` extra; without it the script stops with a message saying so (mcp_server.server.main)

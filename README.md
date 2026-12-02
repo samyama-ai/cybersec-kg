@@ -8,6 +8,8 @@ The release of 2026-11-26 has 1,214,925 nodes and 2,953,571 edges, the
 research papers included (counts per label and edge type in
 [docs/schema.md](docs/schema.md)).
 
+![Cybersecurity KG demo](demo/cybersec-kg.gif)
+
 > Part of the **Samyama** ecosystem — loaded into and queried via the graph engine at [samyama-ai/samyama-graph](https://github.com/samyama-ai/samyama-graph).
 > This repo holds the loader and source-data specifics for the KG.
 
@@ -303,6 +305,11 @@ missing file.
 
 ## Demo
 
+The GIF at the top is `python -m demo.demo`: ten questions that follow one
+bug, Log4Shell, from the public record into the synthetic enterprise and on to
+the fix, every number read from the graph at run time. The questions, how to
+run it and how the GIF was recorded are in [demo/README.md](demo/README.md).
+
 A 45-minute narrated walkthrough was recorded on the Samyama cloud console
 (graph.samyama.cloud) against Samyama Enterprise 1.14.0, on the release of
 2026-11-26. It follows Log4Shell from the public record (the CVE, the
@@ -334,7 +341,7 @@ schema/       # cybersec_kg.cypher: constraints and indexes
 mcp_server/   # MCP server: 13 tools over the KG
 benchmarks/   # the verified query catalog
 data/         # research/: papers and their registry links, exported from samyama-research-kit
-demo/         # triage walkthrough
+demo/         # the narrated terminal demo (and its GIF), the triage walkthrough
 docs/         # schema, ontologies and standards, bridge-coverage audit, engine notes
 tests/        # pytest
 pyproject.toml

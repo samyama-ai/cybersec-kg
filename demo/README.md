@@ -1,5 +1,68 @@
 # Demo
 
+![Cybersecurity KG demo](cybersec-kg.gif)
+
+Ten questions that follow one bug, Log4Shell (CVE-2021-44228), from the public
+record into one enterprise. First what the registries say about it: its scores
+and weaknesses, the products it affects, what attackers do with it, and what
+counters and detects that. Then where it runs in the synthetic enterprise, the
+route from the internet to the crown jewel that runs it, and what fixing it
+costs.
+
+| # | Layer | Question |
+|---:|---|---|
+| 1 | real | Thirteen public registries, each with its licence |
+| 2 | real | Log4Shell in the public record: CVSS, EPSS, in KEV since, weaknesses |
+| 3 | real | The vendors whose products it affects |
+| 4 | real | What an attacker does with it (CTID's ATT&CK mapping) |
+| 5 | real | What counters the way in (D3FEND, and the NIST controls behind each) |
+| 6 | real | What detects it (Sigma rules) |
+| 7 | real bug, synthetic estate | Where it runs in the enterprise |
+| 8 | synthetic | The route from the internet to the crown jewel |
+| 9 | synthetic | What removes it, and what each fix costs |
+| 10 | real bug, synthetic estate | The cheapest upgrades that take exploited bugs off the crown jewels |
+
+The ten queries in full are in [`queries.cypher`](queries.cypher).
+
+## Run it
+
+With the graph loaded on an engine (README, "Load it without building it"):
+
+```bash
+pip install -e ".[demo]"                                  # rich, for the terminal output
+python -m demo.demo --url http://127.0.0.1:8080           # paced, one step after another
+python -m demo.demo --url http://127.0.0.1:8080 --long    # long form: one tall report, as in the GIF
+python -m demo.demo --url http://127.0.0.1:8080 --slides  # one query per screen
+python -m demo.demo --url http://127.0.0.1:8080 --no-pause
+```
+
+Every number is read from the graph at run time, including the counts on the
+title card. Each step carries a tag: `real data` (the public registries),
+`synthetic enterprise`, or `real bug on the synthetic enterprise`.
+
+## The recording
+
+Long form: the whole report on one tall screen, in the layout of the other
+Samyama KG demos.
+
+| File | |
+|---|---|
+| `cybersec-kg.gif` | 1322 by 4234 pixels, 708 KB |
+| `cybersec-kg.cast` | The asciinema recording the GIF was rendered from |
+| `record.sh` | Records and renders both, and rewrites `queries.cypher` |
+
+Recorded on 2026-12-02 against the release of 2026-11-26 (1,214,925 nodes,
+2,953,571 edges) on a Samyama 1.15.0 engine. The closing lines say that the
+enterprise is synthetic; keep them in any copy that is shared.
+
+### Record it again
+
+```bash
+demo/record.sh                                   # http://127.0.0.1:8080, graph default
+demo/record.sh http://127.0.0.1:8080 cybersec
+GIF_HOLD=20 demo/record.sh                       # a longer hold at the end
+```
+
 ## `demo.triage`: from a project's SBOM to a fix plan
 
 ```bash
@@ -41,7 +104,7 @@ D3FEND defence, Sigma rule or NIST control mapped; 14 of 15 crown jewels
 reachable; and, at 40 hours, an exact plan removing 115.9 risk against 30.8
 for ranking by CVSS.
 
-## The narrated demo
+## The 45-minute video
 
 A 45-minute narrated walkthrough was recorded on the Samyama cloud console
 (graph.samyama.cloud) against Samyama Enterprise 1.14.0, on the release of
